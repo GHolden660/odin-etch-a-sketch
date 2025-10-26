@@ -15,3 +15,8 @@ h1 {
     max-width: 750px;
     max-height: 750px;
 }
+
+.colored {
+    background-color: blue;
+    border: blue solid 3px;
+}
