@@ -2,21 +2,21 @@ h1 {
     color: lightskyblue;
 }
 
+button {
+    margin: 20px;
+}
+
 .square {
-    min-width: 40px;
-    min-height: 40px;
     background-color:lightcyan;
-    border: darkgrey solid 3px;
 }
 
 .container {
     display: flex;
     flex-wrap: wrap;
-    max-width: 750px;
-    max-height: 750px;
+    width: 800px;
+    height: 800px;
 }
 
 .colored {
     background-color: blue;
-    border: blue solid 3px;
 }
