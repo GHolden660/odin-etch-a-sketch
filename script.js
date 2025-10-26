@@ -9,16 +9,20 @@ function renderGrid(numRows){
         square.style.minWidth = gridSize;
         square.style.minHeight = gridSize;
         square.addEventListener("mouseenter", () => {
-            square.classList = "square colored";
+            square.style.backgroundColor = getRandomColor();
         });
         container.appendChild(square);
     }
 }
-
+function getRandomColor(){
+    const r = Math.floor(Math.random() * 256);
+    const g = Math.floor(Math.random() * 256);
+    const b = Math.floor(Math.random() * 256);
+    return `rgb(${r}, ${g}, ${b})`;
+}
 function calculateGridSize(rowLength){
     const GRID_SIZE = 800;
     const size = Math.floor(GRID_SIZE / rowLength);
-    console.log(size);
     return size;
 }
 
@@ -32,4 +36,3 @@ btn.addEventListener("click", () => {
 
 
 renderGrid(16);
-calculateGridSize(16);
